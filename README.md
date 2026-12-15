@@ -12,11 +12,11 @@ A self-hosted workspace for coding agents with a boundary around them. It superv
 
 Each runs as a plugin on a tracon node, and each also runs on its own.
 
-- **[sql-review](https://github.com/cosmicspork/sql-review)** gives agents SQL. Keeps read and write credentials seperate and queues writes for review and approval.
+- **[sql-review](https://github.com/cosmicspork/sql-review)** gives agents SQL. Keeps read and write credentials separate and queues writes for review and approval.
 - **[jira-review](https://github.com/cosmicspork/jira-review)** gives agents Jira. Queues writes for review and approval.
 - **[workboard](https://github.com/cosmicspork/workboard)** a fancy TODO.txt with agent tools and links to Jira via a read-only snapshot.
 - **[hora](https://github.com/cosmicspork/hora)** another review and approval queue to use with agents, for time tracking.
-- **[hoja](https://github.com/cosmicspork/hoja)** I got tired of halucinations in documents co-authored by agents, so this adds yet another review and approval queue with some fancy tricks.
+- **[hoja](https://github.com/cosmicspork/hoja)** I got tired of hallucinations in documents co-authored by agents, so this adds yet another review and approval queue with some fancy tricks.
 
 **Built with:** Rust, Svelte, SQLite, MCP, Typst
 
@@ -50,6 +50,6 @@ End-to-end-encrypted turn-based games over a zero-knowledge relay, [playable now
 
 ### [homelab](https://github.com/cosmicspork/homelab)
 
-GitOps Kubernetes on DigitalOcean: Flux v2, SOPS + age secrets, Cloudflare Tunnel for ingress, and VolSync backups to R2. It runs the tracon hub and a node, image builds for tracon, the pager and svastha relays, and a few self-hosted apps (Immich, FreshRSS, and a Minecraft server for my modpack).
+GitOps Kubernetes on DigitalOcean: Flux v2, SOPS + age secrets, Cloudflare Tunnel for ingress, and VolSync backups to R2. It runs tracon's home node for my mesh, the pager and svastha relays, and a few self-hosted apps (Immich, FreshRSS, and a Minecraft server for my modpack).
 
 **Built with:** Kubernetes, DigitalOcean, Flux, SOPS, Cloudflare Tunnel, VolSync
