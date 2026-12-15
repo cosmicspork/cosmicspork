@@ -17,6 +17,7 @@ Each runs as a plugin on a tracon node, and each also runs on its own.
 - **[workboard](https://github.com/cosmicspork/workboard)** a fancy TODO.txt with agent tools and links to Jira via a read-only snapshot.
 - **[hora](https://github.com/cosmicspork/hora)** another review and approval queue to use with agents, for time tracking.
 - **[hoja](https://github.com/cosmicspork/hoja)** I got tired of hallucinations in documents co-authored by agents, so this adds yet another review and approval queue with some fancy tricks.
+- **[share](https://github.com/cosmicspork/share)** a personal service for sharing links, pastes, and web bundles on Cloudflare Workers.
 
 **Built with:** Rust, Svelte, SQLite, MCP, Typst
 
